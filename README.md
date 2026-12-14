@@ -1,5 +1,19 @@
-# Road-accident-Analysis-
+# Road-accident-analysis
 # Road Accident Analysis in Million-Plus Cities of India (2020)
+
+## Live Interactive Dashboard
+This repository includes an interactive **Streamlit + Plotly** live dashboard (`app.py`) alongside the exploratory Jupyter notebook.
+
+### Run the Live Dashboard Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+Then open `http://localhost:8501` in your browser to filter by cause dimension, subcategory, and city, explore the risk matrix, treemap, heatmap, and export filtered CSV or Markdown reports.
+
+### Deploy Online (Streamlit Community Cloud)
+1. Push this repository to GitHub (`sanjanakrishnaraj0-lang/Road-accident-analysis`).
+2. Visit [share.streamlit.io](https://share.streamlit.io/), select this repository, branch `main`, and main file `app.py`, then click **Deploy**.
 
 ## Project Overview
 This project analyzes road accident data from 50 million-plus cities in India for the year 2020, focusing on identifying the primary causes, subcategories, outcomes, and counts of accidents. Using Python and data analysis libraries like Pandas, Matplotlib, Seaborn, Plotly, and scikit-learn, this project uncovers patterns in accident data to inform targeted road safety interventions. The dataset includes information on various accident causes (e.g., Road Features, Traffic Violations, Over Speeding) and outcomes (e.g., Total Number of Accidents, Persons Killed, Grievous Injuries).
